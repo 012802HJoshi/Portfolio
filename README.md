@@ -31,4 +31,9 @@ link previews can read it, and adds the structured data, `robots.txt` and `sitem
 
 - Words for Google: `seo` in `src/data/site.js`. Picture for shared links: `public/share.png` (1200 x 630).
 - With a custom domain, set `siteUrl` in `src/data/site.js`. On Vercel or Netlify the address is found by itself.
-- Put the `dist` folder online, then add the site in Google Search Console and submit `sitemap.xml`.
+- Once the site is online, add it in Google Search Console and submit `sitemap.xml`.
+
+## Put it online
+
+Cloudflare builds and publishes every push to `main`. Its settings are in `wrangler.jsonc`:
+build command `npm run build`, deploy command `npx wrangler deploy`.

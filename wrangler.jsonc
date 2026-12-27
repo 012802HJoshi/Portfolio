@@ -1,0 +1,9 @@
+{
+  // Settings for Cloudflare. "npm run build" makes dist, and "npx wrangler deploy" puts it online.
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

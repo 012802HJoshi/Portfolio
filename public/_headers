@@ -1,0 +1,9 @@
+# Read by Cloudflare. Files in /assets get a new name when they change, so browsers can keep them.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Google should list harshitjoshidev.com, not Cloudflare's own copy of the address.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

@@ -39,6 +39,56 @@ export const seo = {
   ],
 }
 
+// The page for people who search for someone to hire. The build writes it to its own address.
+export const hire = {
+  path: '/hire-software-developer/',
+  title: 'Hire Harshit Joshi | Software Developer in Dehradun, India',
+  description:
+    'Hire Harshit Joshi, a software developer in Dehradun, India, for full-time or remote work on Node.js backends, Google Cloud and AWS infrastructure, and CI/CD pipelines.',
+  heading: 'Hire Harshit Joshi, a Software Developer in Dehradun, India',
+  lead: 'I am a software engineer with 2+ years of experience in backend development, cloud infrastructure and CI/CD. I am open to full-time and remote roles.',
+  work: [
+    {
+      title: 'Backend Development',
+      text: 'I write APIs and real-time servers in Node.js, with MySQL, MongoDB and Redis for the data.',
+      projects: ['Real-Time Multiplayer Game Server', 'Global and Monthly Leaderboards', 'High-Performance API Gateway'],
+    },
+    {
+      title: 'Cloud Infrastructure',
+      text: 'I set up and manage servers, networks, firewalls, databases and storage on Google Cloud, and I also work with AWS.',
+      projects: ['Managing Cloud Infrastructure'],
+    },
+    {
+      title: 'CI/CD and Deployment',
+      text: 'I build pipelines with Jenkins and GitHub Actions, and deploy with Docker, Ansible, Nginx and Kubernetes.',
+      projects: ['Automated Deployment to a VM'],
+    },
+    {
+      title: 'Agentic AI',
+      text: 'I work on AI assistants that answer questions from company data, using SQL for the numbers and RAG for the context.',
+      projects: ['AI Revenue Analyst'],
+    },
+  ],
+  questions: [
+    {
+      question: 'What roles are you looking for?',
+      answer: 'Software Engineer, Software Developer and Backend Developer roles, full-time or remote.',
+    },
+    {
+      question: 'Where are you based?',
+      answer: 'In Dehradun, Uttarakhand, India. My time zone is India Standard Time (UTC+5:30).',
+    },
+    {
+      question: 'Which languages do you write?',
+      answer: 'JavaScript with Node.js, Java and C. For the screen I use React and Next.js.',
+    },
+    {
+      question: 'How can I reach you?',
+      answer: 'Send me an email, a WhatsApp message or a message on LinkedIn. My resume is below as a PDF.',
+    },
+  ],
+}
+
 export const email = 'harshitjoshi2002@gmail.com'
 export const phone = { label: '+91 95489 41358', href: 'tel:+919548941358' }
 
@@ -235,6 +285,7 @@ export const footerLinks = [
       { label: 'Profile', href: '#about' },
       { label: 'Experience', href: '#about' },
       { label: 'Resume', href: '#resume' },
+      { label: 'Hire Me', href: hire.path },
     ],
   },
   {

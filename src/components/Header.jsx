@@ -1,14 +1,15 @@
 import { menu } from '../data/site.js'
 
-export default function Header() {
+// "home" is the address of the home page, for pages other than the home page itself.
+export default function Header({ home = '' }) {
   return (
     <header id="home" className="wrap header">
-      <a href="#home" className="logo">
+      <a href={home || '#home'} className="logo">
         HARSHIT JOSHI
       </a>
       <nav aria-label="Main" className="menu">
         {menu.map((item) => (
-          <a key={item.label} href={item.href}>
+          <a key={item.label} href={home + item.href}>
             {item.label}
           </a>
         ))}

@@ -748,6 +748,68 @@ button:focus-visible {
   background: #070707;
 }
 
+/* The page for hiring searches */
+.hire-top {
+  display: grid;
+  gap: 28px;
+  padding-top: clamp(56px, 7vw, 104px);
+}
+
+.hire-top h1 {
+  max-width: 1100px;
+  font-size: clamp(36px, 5.2vw, 84px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.hire-top p {
+  max-width: 573px;
+  font-size: 17px;
+  line-height: 25px;
+  text-wrap: pretty;
+}
+
+.hire-list {
+  padding-top: clamp(64px, 7vw, 104px);
+}
+
+.hire-list .eyebrow {
+  margin-bottom: 12px;
+}
+
+.hire-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 6px 24px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--line);
+  font-size: 17px;
+  line-height: 25px;
+}
+
+.hire-row h3 {
+  font-size: inherit;
+}
+
+.hire-row p {
+  max-width: 573px;
+  text-wrap: pretty;
+}
+
+.hire-projects {
+  margin-top: 6px;
+  color: #666;
+  font-size: 15px;
+}
+
+.hire-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 12px;
+}
+
 /* Touch screens need bigger targets */
 @media (pointer: coarse) {
   .footer nav a {

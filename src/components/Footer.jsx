@@ -2,7 +2,7 @@ import { email, footerLinks, phone, profiles, whatsapp } from '../data/site.js'
 
 const year = new Date().getFullYear()
 
-export default function Footer({ thumbRef }) {
+export default function Footer({ thumbRef, home = '' }) {
   return (
     <footer id="footer" className="footer">
       <svg className="footer-lines" aria-hidden="true" viewBox="0 0 1440 640" preserveAspectRatio="none">
@@ -18,7 +18,7 @@ export default function Footer({ thumbRef }) {
               <nav key={group.title} aria-label={group.title}>
                 <p>{group.title}</p>
                 {group.links.map((link) => (
-                  <a key={link.label} href={link.href}>
+                  <a key={link.label} href={link.href.startsWith('#') ? home + link.href : link.href}>
                     {link.label}
                   </a>
                 ))}
@@ -59,7 +59,7 @@ export default function Footer({ thumbRef }) {
             {/* The year is written when the site is built, so it may differ from today's. */}
             <p className="copyright" suppressHydrationWarning>© {year} Harshit Joshi. All rights reserved.</p>
           </div>
-          <canvas ref={thumbRef} className="thumb" aria-hidden="true" />
+          {thumbRef && <canvas ref={thumbRef} className="thumb" aria-hidden="true" />}
         </div>
       </div>
     </footer>
